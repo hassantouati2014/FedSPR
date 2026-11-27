@@ -1,0 +1,9 @@
+# CIFAR datasets (downloaded automatically by fedbcgd.py)
+data/
+# experiment outputs
+results/
+*.ckpt.pt
+*.ckpt.pt.tmp
+*.pt
+__pycache__/
+*.pyc
